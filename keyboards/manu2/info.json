@@ -1,0 +1,81 @@
+{
+    "manufacturer": "manu",
+    "keyboard_name": "manusskele",
+    "maintainer": "manu",
+    "bootloader": "caterina",
+    "diode_direction": "COL2ROW",
+    "features": {
+        "bootmagic": true,
+        "command": true,
+        "console": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "matrix_pins": {
+        "cols": ["D4", "C6", "D7", "E6", "B4", "B5"],
+        "rows": ["B6", "B2", "B1"]
+    },
+    "processor": "atmega32u4",
+    "url": "",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x0000",
+        "vid": "0xFEED"
+    },
+    "bootmagic":{
+        "matrix": [0, 0]
+    },
+    "split": {
+        "enabled": true
+    },
+    "layouts": {
+        "LAYOUT_split_3x5_3": {
+            "layout": [
+                {"label":"q","matrix": [2, 0], "x": 5, "y": 3.75},
+                {"label":"w","matrix": [2, 1], "x": 4, "y": 2.25},
+                {"label":"e","matrix": [2, 2], "x": 3, "y": 2.125},
+                {"label":"r","matrix": [2, 3], "x": 2, "y": 2},
+                {"label":"t","matrix": [2, 4], "x": 1, "y": 2.125},
+
+                {"label":"y","matrix": [5, 4], "x": 0, "y": 0.25},
+                {"label":"u","matrix": [5, 3], "x": 12, "y": 3.5},
+                {"label":"i","matrix": [5, 2], "x": 12, "y": 3.75},
+                {"label":"o","matrix": [5, 1], "x": 9, "y": 2},
+                {"label":"p","matrix": [5, 0], "x": 11, "y": 0.25},
+
+                {"label":"a","matrix": [1, 0], "x": 0, "y": 1.25},
+                {"label":"s","matrix": [1, 1], "x": 1, "y": 3.25},
+                {"label":"d","matrix": [1, 2], "x": 2, "y": 1},
+                {"label":"f","matrix": [1, 3], "x": 3, "y": 1.125},
+                {"label":"g","matrix": [1, 4], "x": 4, "y": 1.25},
+
+                {"label":"h","matrix": [4, 4], "x": 7, "y": 1.25},
+                {"label":"j","matrix": [4, 3], "x": 8, "y": 1.125},
+                {"label":"k","matrix": [4, 2], "x": 9, "y": 1},
+                {"label":"l","matrix": [4, 1], "x": 10, "y": 1.125},
+                {"label":"nn","matrix": [4, 0], "x": 11, "y": 1.25},
+
+                {"label":"z","matrix": [0, 0], "x": 10, "y": 0.125},
+                {"label":"x","matrix": [0, 1], "x": 9, "y": 0},
+                {"label":"c","matrix": [0, 2], "x": 8, "y": 0.125},
+                {"label":"v","matrix": [0, 3], "x": 8, "y": 2.125},
+                {"label":"b","matrix": [0, 4], "x": 5, "y": 0.25},        
+
+                {"label":"n","matrix": [3, 4], "x": 4, "y": 0.25},
+                {"label":"m","matrix": [3, 3], "x": 3, "y": 0.125},
+                {"label":",","matrix": [3, 2], "x": 10, "y": 2.125},
+                {"label":".","matrix": [3, 1], "x": 12, "y": 3.25},
+                {"label":"-","matrix": [3, 0], "x": 11, "y": 2.25},
+               
+               
+                {"label":"win","matrix": [2, 5], "x": 0, "y": 2.25},
+                {"label":"bs","matrix": [1, 5], "x": 7, "y": 0.25},
+                {"label":"sp","matrix": [0, 5], "x": 7, "y": 2.25},
+                {"label":"1","matrix": [3, 5], "x": 5, "y": 3.5},
+                {"label":"ent","matrix": [4, 5], "x": 2, "y": 0},
+                {"label":"alt","matrix": [5, 5], "x": 1, "y": 0.125}
+            ]
+        }
+    }
+}
